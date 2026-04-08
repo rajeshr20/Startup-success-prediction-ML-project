@@ -130,14 +130,6 @@ images/feature_importance.png
 
 Shows relationship between different features.
 
-(Add heatmap screenshot here)
-
-Example file name:
-
-images/heatmap.png
-
----
-
 # 💻 Streamlit Web Application
 
 User enters startup details through web interface.
@@ -169,14 +161,6 @@ Startup likely to SUCCEED
 
 Success Probability: 84%
 
-(Add output screenshot here)
-
-Example file name:
-
-images/output.png
-
----
-
 # 🛠 Technologies Used
 
 Python  
@@ -185,9 +169,7 @@ NumPy
 Scikit-learn  
 Matplotlib  
 Seaborn  
-Streamlit  
-Pickle  
-
+Streamlit    
 ---
 
 # 📂 Project Structure
@@ -201,10 +183,6 @@ ML_Startup/
 ├── model_columns.pkl
 ├── startup_success_dataset.csv
 │
-├── images/
-│ ├── heatmap.png
-│ ├── feature_importance.png
-│ ├── output.png
 │
 └── README.md
 
